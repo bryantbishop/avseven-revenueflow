@@ -5,7 +5,9 @@
 - Billing contact:
 - Engagement / deal ID:
 - Installment ID:
-- Source and confirmed billing trigger:
+- Source and billing trigger (confirmed / unconfirmed):
+- Amount basis and confidence (confirmed / proposed):
+- Material blockers and exact confirmation needed:
 - Proposed issue date:
 - Payment terms / due date:
 - Currency:
