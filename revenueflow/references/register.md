@@ -18,6 +18,11 @@ One row per incoming payment obligation, with immutable obligation_id and deal_i
 - A recurring retainer may have future periods; distinguish contractually committed periods from optional renewals. For percentage or contingent fees with unknown basis, do not enter invented amounts.
 - Totals across currencies require an explicitly chosen FX source/date; otherwise show separately. Never mix gross, net, current, forecast and paid totals.
 
+## Billing instruction versus calculation periods
+
+- Record calculation periods as supporting detail; create installment rows only from the actual billing schedule. If an email asks for a percentage without naming its base, use the deal parties, allocation and remaining balance to rank interpretations, not to invent certainty. Keep alternatives out of additive dashboard totals.
+- A payer's written billing request is relevant evidence; it does not by itself resolve a material contradictory contractual clause. Prepare the best-supported proposed invoice for review while asking only what changes the billing decision.
+
 ## Example A: commercial leasing commission
 Synthetic: total fee $20,000, 40% share to the user's brokerage. Brokerage entitlement $8,000. Half on execution, half at verified occupancy; execution confirmed. Ready now $4,000; conditional $4,000 until occupancy, even if forecast date has passed. Do not bill on a calendar estimate alone.
 
