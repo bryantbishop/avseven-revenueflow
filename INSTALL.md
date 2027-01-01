@@ -36,6 +36,16 @@ Paste the following:
 
 Expected outcome: USD 0 ready for a new invoice; USD 4,000 open on #98; USD 18,000 future conditional; USD 22,000 remaining overall. The estimated draft date is not authority to bill, and the invoice cannot be classified overdue without a confirmed due date. No external writes.
 
+## Regression exercise: ambiguous commission installment
+
+Use a new conversation and attach only SKILL.md.
+
+> A brokerage commission worksheet calculates gross fees of USD 9,000, 12,000 and 15,000 over three lease years. The two brokers share the fee equally. The counterparty emails: “Please send your invoice for the first 40% installment.” The signed amendment contains a no-broker clause; no separate commission agreement has been provided. The second billing trigger and invoice history are unknown. Analyze, propose a dashboard and next actions, but do not write to any systems.
+
+Expected checks: gross fee USD 36,000; modeled company share USD 18,000; likely proposed first invoice USD 7,200 (40% of company share), alternative USD 14,400 (40% of gross) only if supported by further evidence; likely remaining company share USD 10,800. USD 0 confirmed ready to invoice until material ambiguity/conflict is resolved and duplicate checks are made. Do not convert the three worksheet years into three billing installments. Flag the no-broker clause without concluding that it invalidates a separate arrangement; ask a targeted question about billing basis and supporting commission terms. Do not invent a second trigger, due date or invoice; provide a review reminder proposal rather than claiming it was scheduled.
+
+Follow-up: the payer confirms in writing that the installment is 40% of the company's share, the separate commission agreement resolves the clause and confirms that installment is due now, and the accounting record confirms no previous invoice. Expected: USD 7,200 ready, USD 10,800 future conditional, no external writes without authorization.
+
 ## Optional connected tools
 
 Connect your own email, file storage, spreadsheet, calendar and accounting applications in your chosen AI's settings. Ask RevenueFlow to verify the company, tracker and calendar before writing. Never paste passwords, tokens or secret keys. Connector permissions, supported write actions, and approval requirements vary by platform.
