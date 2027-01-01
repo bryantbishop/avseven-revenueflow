@@ -45,9 +45,9 @@ Example prompt:
 - No mandatory connectors or credentials bundled with the skill.
 - With integrations, use each user's own authorized accounts; without them, produce portable CSV, invoice summaries and calendar-ready dates.
 
-## Version 1.0
+## Version 1.1.0
 
-Initial public release of the workflow, templates and synthetic examples. The skill passed structural validation and one independent synthetic consulting scenario involving partial payment and a future conditional milestone. Platform-specific import and connector execution have not yet been end-to-end tested; availability depends on plan, permissions and supported actions.
+Evidence-first billing analysis, separate calculation periods and payment installments, proposed invoices that remain pending verification, conflict handling, transaction isolation, and a standalone register schema. The initial cross-platform workflow was exercised in ChatGPT and Claude; v1.1 has structural validation, but fresh platform regression runs and connector execution are still pending. See [the changelog](CHANGELOG.md) and [verification exercises](INSTALL.md).
 
 RevenueFlow does not replace accounting software, review of legal agreements or your professional judgment. Review all billing terms and proposed financial actions. Never upload private client records to this public repository.
 
